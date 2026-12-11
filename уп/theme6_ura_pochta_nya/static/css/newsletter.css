@@ -1,0 +1,12 @@
+.nl-box{box-sizing:border-box;max-width:740px;margin:28px auto;padding:24px;background:#faf6ed;color:#3b3028;border:1px solid #d5c7b6;border-radius:12px;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere;}
+.nl-box h2{margin:0 0 12px;color:#3b3028;font-size:26px;line-height:1.2;}
+.nl-box p{margin:0 0 14px;}
+.nl-form{display:grid;gap:10px;}
+.nl-form>input{box-sizing:border-box;width:100%;min-height:48px;padding:10px 12px;border:1px solid #9a8b7b;border-radius:6px;background:white;color:#302720;font:inherit;}
+.nl-check{display:flex;align-items:flex-start;gap:10px;min-height:48px;cursor:pointer;}
+.nl-check input{flex:none;width:20px;height:20px;margin-top:3px;accent-color:#514033;}
+.nl-box a{color:#75502d;text-decoration:underline;}
+.nl-button{box-sizing:border-box;min-height:48px;padding:12px 20px;border:0;border-radius:6px;background:#47372e;color:#fff;font:600 16px system-ui,sans-serif;cursor:pointer;}
+.nl-button:disabled{background:#d8d0c4;color:#65584c;cursor:not-allowed;}
+.nl-note{padding:10px;background:#efe4d2;border-radius:6px;font-size:15px;}
+@media(max-width:768px){.nl-box{margin:20px 10px;padding:18px;}.nl-box h2{font-size:23px;}}
